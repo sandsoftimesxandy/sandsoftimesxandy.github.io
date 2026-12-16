@@ -1,5 +1,8 @@
+a {
+    color: #E6B86A;
+}
 a:visited{
-    color: blue;
+    color: #E6B86A;;
 }
 img {
     height: auto;
@@ -17,8 +20,11 @@ img {
         border: 5px solid blue;
     }
 body {
-	!font-family: sans-serif;
-    !font-family: 'Courier New', monospace;
+	/*!font-family: sans-serif;*/
+    /*!font-family: 'Courier New', monospace;*/
+    color: #E8E4DC;
+    margin: 0;
+    padding: 0;
 }
 .wrapper {
     display: flex;
@@ -26,7 +32,9 @@ body {
     gap: 0px; /* space in between */
   }
 .myDiv{
-	background-color: #E7CF9E;
+	/*Left side of the page*/
+	/*!background-color: #E7CF9E;*/
+    background-color: #121212;
 	!margin-right: 50%;
 	!float: left;
 	width: 30%;
@@ -36,7 +44,9 @@ body {
 	!font-size: small;
 }
 .myKiv{
-	background-color: #FFE7B7;
+	/*Right side of the page*/
+	/*!background-color: #FFE7B7;*/
+    background-color: #1E1E1E;
 	!margin-left: 50%;
 	!float: right;
 	width: 70%;
@@ -78,7 +88,8 @@ body {
 .carousel-container{
   width: 100%;
   overflow: hidden;
-  !background-color: black;
+  /*background-color: blue;*/
+  background-color: #D6C4A5;
 
 }
 
