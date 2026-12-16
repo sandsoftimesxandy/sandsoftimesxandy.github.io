@@ -262,7 +262,7 @@ def rewrite_query_node(state: State) -> State:
 
 #tavily = TavilySearchResults(max_results=5)
 
-tavily = TavilySearchResults(max_results=5, tavily_api_key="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")
+tavily = TavilySearchResults(max_results=5, tavily_api_key="put your tavily api key here")
 
 def web_search_node(state: State) -> State:
   q = state.get("web_query") or state["question"]
